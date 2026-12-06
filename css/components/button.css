@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Button — primary CTA with sliding arrow (use with .t-button)
+   Figma: "Button" (DOWNLOAD RESUME / GET IN TOUCH / SEND MESSAGE)
+   Magnetic pull on desktop: js/animations/interactions.js (transform only,
+   so it never clashes with the colour/shadow transitions below).
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: var(--control-height);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-5);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  text-align: center;
+  white-space: nowrap;
+  box-shadow: var(--shadow-cta);
+  transition:
+    background-color var(--duration) var(--ease-out),
+    box-shadow var(--duration) var(--ease-out);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background-color: var(--color-primary-hover);
+  box-shadow: var(--shadow-cta-hover);
+}
+
+.btn__icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-white);
+}
+
+/* Two arrows: the visible one slides out, the hidden one slides in */
+.btn__arrow {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.btn__arrow--next {
+  left: -22px;
+}
+
+.btn:hover .btn__arrow,
+.btn:focus-visible .btn__arrow {
+  transform: translateX(24px);
+}

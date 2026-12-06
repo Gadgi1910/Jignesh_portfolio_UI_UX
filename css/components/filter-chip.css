@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Filter chip — category toggle (ALL PROJECTS / WEB DESIGN / APP DESIGN)
+   Figma: "Category filter". Use with .t-label.
+   ========================================================================== */
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-height-sm);
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid var(--color-gray-20);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-gray-60);
+  white-space: nowrap;
+  transition:
+    background-color var(--duration) var(--ease-out),
+    border-color var(--duration) var(--ease-out),
+    color var(--duration) var(--ease-out),
+    box-shadow var(--duration) var(--ease-out);
+}
+
+.filter-chip:hover,
+.filter-chip:focus-visible {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary-text);
+}
+
+.filter-chip[aria-pressed="true"] {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-cta);
+}

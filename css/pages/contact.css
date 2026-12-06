@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Contact page — introduction, contact information, enquiry form
+   Figma: "Contact Us" (1:114)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Introduction
+   -------------------------------------------------------------------------- */
+
+.contact-intro {
+  padding-block: var(--intro-space);
+}
+
+.contact-intro__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--intro-gap);
+}
+
+.contact-intro__title {
+  color: var(--color-gray-80);
+}
+
+.contact-intro__text {
+  max-width: var(--measure);
+}
+
+/* --------------------------------------------------------------------------
+   Workspace: information column + enquiry form
+   -------------------------------------------------------------------------- */
+
+.contact-workspace {
+  padding-bottom: var(--section-space);
+}
+
+.contact-workspace__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--split-gap);
+}
+
+.contact-info {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  gap: var(--stack-lg);
+  width: clamp(300px, 27.778vw, 400px);
+  padding-top: var(--space-5);
+}
+
+.contact-info__note {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-md);
+}
+
+.contact-info__social {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-md);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-gray-20);
+}
+
+.contact-info__social-text {
+  color: var(--color-gray-60);
+}
+
+.contact-info__email {
+  align-self: flex-start;
+}
+
+.contact-info__tip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-sm);
+  padding: var(--space-6);
+  border-radius: var(--radius-card);
+  background-color: var(--color-gray-5);
+}
+
+/* Enquiry form card */
+.enquiry-form {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-width: 0;
+  padding: clamp(var(--space-5), 2.778vw, var(--space-7));
+  border: 1px solid var(--color-gray-20);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+}
+
+.enquiry-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.enquiry-form__hint,
+.enquiry-form__note {
+  color: var(--color-gray-60);
+}
+
+.enquiry-form__hint {
+  white-space: pre-wrap;
+}
+
+.enquiry-form__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+@media (max-width: 1024px) {
+  .contact-workspace__inner {
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .contact-info {
+    width: 100%;
+    padding-top: 0;
+  }
+
+  .enquiry-form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .enquiry-form__row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

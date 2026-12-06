@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROSPARK Capital - Financial Services — Jignesh Gadgi</title>
+    <meta
+      name="description"
+      content="ROSPARK Capital case study: a financial services website for private-market investing, designed by Jignesh Gadgi."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Jignesh Gadgi" />
+    <meta property="og:title" content="ROSPARK Capital - Financial Services — Jignesh Gadgi" />
+    <meta property="og:description" content="ROSPARK Capital case study: a financial services website for private-market investing, designed by Jignesh Gadgi." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+      /* Before first paint: JS flag, and the 0–100% loader on the first page of a visit */
+      (function (root) {
+        var seen = false;
+        root.classList.add("js");
+        try {
+          seen = sessionStorage.getItem("jg-loaded") === "1";
+        } catch (error) {}
+        if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("has-loader");
+        }
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/case-study.css" />
+    <script src="../js/vendor/gsap.min.js" defer></script>
+    <script src="../js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="../js/animations/motion.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/animations/page-transition.js" defer></script>
+    <script src="../js/animations/loader.js" defer></script>
+    <script src="../js/animations/cursor.js" defer></script>
+    <script src="../js/animations/scroll-animations.js" defer></script>
+    <script src="../js/animations/interactions.js" defer></script>
+  </head>
+
+  <body class="page-case-study">
+    <a class="skip-link t-button" href="#main">SKIP TO CONTENT</a>
+    <div class="loader" aria-hidden="true">
+      <div class="container loader__inner">
+        <div class="loader__meta t-caption">
+          <span>Jignesh Gadgi</span>
+          <span>AI-Assisted Designer</span>
+        </div>
+        <div class="loader__footer">
+          <p class="loader__count"><span data-loader-count>0</span><span class="loader__percent">%</span></p>
+          <div class="loader__status t-caption">
+            <span data-loader-status>Loading</span>
+            <span>Portfolio 2026</span>
+          </div>
+          <div class="loader__bar"><span data-loader-bar></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+          <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+        </a>
+
+        <div class="site-header__utilities">
+          <p class="datetime t-caption">
+            <span data-date>Oct 14, 2026</span>
+            <span class="datetime__divider" aria-hidden="true">|</span>
+            <span data-time>10:42 AM</span>
+          </p>
+
+          <button
+            class="menu-toggle t-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu" aria-haspopup="dialog"
+            data-menu-toggle
+          >
+            <span class="menu-toggle__label">MENU</span>
+            <span class="menu-toggle__icon">
+              <img src="../assets/icons/menu-duo-md.svg" width="24" height="24" alt="" />
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ================= Menu overlay ================= -->
+    <div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+      <div class="site-header">
+        <div class="container site-header__inner">
+          <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+            <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+          </a>
+
+          <div class="site-header__utilities">
+            <p class="datetime t-caption">
+              <span data-date>Oct 14, 2026</span>
+              <span class="datetime__divider" aria-hidden="true">|</span>
+              <span data-time>10:42 AM</span>
+            </p>
+
+            <button class="menu-toggle t-nav" type="button" data-menu-close>
+              <span class="menu-toggle__label">Close</span>
+              <span class="menu-close__icon">
+                <img src="../assets/icons/close-x.svg" width="24" height="24" alt="" />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container menu-overlay__body">
+        <div class="menu-overlay__context">
+          <div class="menu-overlay__identity">
+            <p class="menu-overlay__name t-h4">Jignesh Gadgi</p>
+            <p class="menu-overlay__muted t-caption">AI-Assisted Designer</p>
+          </div>
+        </div>
+
+        <nav class="menu-overlay__main" aria-label="Main">
+          <ul class="menu-links">
+            <li>
+              <a class="menu-link" href="../index.html">
+                <span class="menu-link__index t-caption">01</span>
+                <span class="menu-link__label t-nav-xl">Home</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="projects.html">
+                <span class="menu-link__index t-caption">02</span>
+                <span class="menu-link__label t-nav-xl">Projects</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="contact.html">
+                <span class="menu-link__index t-caption">03</span>
+                <span class="menu-link__label t-nav-xl">Contact Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="about.html">
+                <span class="menu-link__index t-caption">04</span>
+                <span class="menu-link__label t-nav-xl">About Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-overlay__footer">
+        <div class="container menu-overlay__footer-inner">
+          <p class="menu-overlay__muted t-caption">© 2026 Jignesh Gadgi</p>
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- ================= Project introduction ================= -->
+      <section class="case-intro" aria-labelledby="case-title">
+        <div class="container case-intro__inner">
+          <a class="back-link t-label" href="projects.html">
+            <img class="back-link__icon" src="../assets/icons/arrow-left-sm.svg" width="24" height="24" alt="" />
+            ALL PROJECTS
+          </a>
+
+          <div class="case-intro__heading">
+            <h1 class="case-intro__title t-h1" id="case-title">ROSPARK Capital - Financial Services</h1>
+            <p class="case-intro__disciplines t-body-lg">
+              UI/UX Design · Website Design · Responsive Web Design
+            </p>
+          </div>
+
+          <dl class="case-facts">
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">ROLE</dt>
+              <dd class="t-body-lg">UI/UX Designer</dd>
+            </div>
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">INDUSTRY</dt>
+              <dd class="t-body-lg">FinTech · Financial Advisory &amp; Investment Management</dd>
+            </div>
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">TOOLS</dt>
+              <dd class="t-body-lg">Figma, AI (Chat GPT, Claude)</dd>
+            </div>
+          </dl>
+
+          <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/hero.jpg" alt="ROSPARK Capital home page on a laptop: Your trusted partner for private market and unlisted share investments" width="1280" height="768" fetchpriority="high" /></div>
+        </div>
+      </section>
+
+      <!-- ================= Case study narrative ================= -->
+      <section class="case-story" aria-label="Case study">
+        <div class="container case-story__inner">
+          <div class="case-section case-section--divided">
+            <div class="case-section__title">
+              <h2 class="t-h3">Project Overview</h2>
+              <a
+                class="btn t-button"
+                href="https://rosparkcapital.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                LIVE LINK
+                <span class="btn__icon" aria-hidden="true">
+                  <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                  <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="case-section__copy">
+              <p class="t-body-lg">
+                ROSPARK Capital is a financial services platform designed to help investors explore
+                private-market opportunities and access investment products through a research-driven,
+                transparent advisory experience.
+              </p>
+              <p class="t-body-lg">
+                The website presents investment opportunities in unlisted and pre-IPO shares, mutual
+                funds, fixed-income instruments, and bonds. It also provides company information,
+                investment details, FAQs, and inquiry options to help users understand available
+                opportunities and connect with the advisory team.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-section">
+            <div class="case-section__title">
+              <h2 class="t-h3">Problem &amp; Solution</h2>
+            </div>
+            <div class="case-section__copy">
+              <p class="t-body-lg">
+                Investors exploring unlisted shares, pre-IPO opportunities, mutual funds, and
+                fixed-income products often face challenges in finding reliable information, comparing
+                investment options, understanding associated risks, and navigating complex financial
+                terminology. The website needed a clear information structure that could communicate
+                investment opportunities, build user confidence, and simplify the process of discovering
+                products and contacting financial advisors.
+              </p>
+              <p class="t-body-lg">
+                Designed a user-focused financial services website with intuitive navigation,
+                structured investment categories, scannable investment cards, clear calls to action, and
+                dedicated sections for company information, compliance, research, and frequently asked
+                questions. The interface prioritizes visual hierarchy, readability, consistency, and
+                responsive layouts to make investment information easier to explore across devices. The
+                overall UX approach focuses on reducing navigation friction, improving information
+                accessibility, and creating a professional, trustworthy digital experience that supports
+                investor inquiries and lead generation.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-gallery">
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/showcase.jpg" alt="Full-length ROSPARK Capital website designs: hero, about, top unlisted shares, IPO section and footer" width="1280" height="1978" loading="lazy" /></div>
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/products.jpg" alt="Investment product cards: Equity Mutual Funds, Government Bonds, Corporate Bonds and NCDs, Tax-Free Bonds, International and FOF, Hybrid and Balanced Funds" width="1280" height="936" loading="lazy" /></div>
+            <div class="case-gallery__row">
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/tile-shares.jpg" alt="Top unlisted shares list card for Chennai Super Kings with price per unit and a Send Inquiry button" width="628" height="698" loading="lazy" /></div>
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/tile-laptop.jpg" alt="Unlisted Shares and Pre-IPO Opportunities page on a laptop" width="628" height="698" loading="lazy" /></div>
+            </div>
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/rospark-capital/laptop-wide.jpg" alt="Why Choose ROSPARK Capital section on a laptop" width="1280" height="698" loading="lazy" /></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= Next project ================= -->
+      <section class="next-project" aria-labelledby="next-project-title">
+        <div class="container next-project__inner">
+          <p class="eyebrow t-eyebrow">NEXT PROJECT</p>
+          <a class="next-project__link" href="the-unlived-self.html" data-cursor-label="Next">
+            <span class="next-project__identity">
+              <span class="next-project__title t-h2" id="next-project-title">The Unlived Self</span>
+              <span class="t-body-lg">Website · Web Design</span>
+            </span>
+            <img class="next-project__arrow" src="../assets/icons/arrow-right-lg.svg" width="48" height="48" alt="" />
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= Contact invitation ================= -->
+      <section class="contact-cta contact-cta--dark section" id="contact" aria-labelledby="contact-title" data-cursor-theme="dark">
+        <div class="container contact-cta__inner">
+          <div class="contact-cta__text section-heading">
+            <p class="eyebrow t-eyebrow">HAVE AN IDEA IN MIND?</p>
+            <h2 class="contact-cta__title t-h2" id="contact-title">
+              Let’s create something<br />
+              meaningful together.
+            </h2>
+          </div>
+
+          <a class="btn t-button" href="contact.html">
+            GET IN TOUCH
+            <span class="btn__icon" aria-hidden="true">
+              <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <p class="site-footer__name t-brand">Jignesh Gadgi</p>
+            <p class="t-body-lg">
+              Let's build something amazing together. I'm always open to new projects and
+              collaborations.
+            </p>
+            <a class="btn t-button" href="contact.html">
+              GET IN TOUCH
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <nav class="site-footer__nav t-nav" aria-label="Footer">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+
+          <p class="site-footer__copyright t-caption">© 2026 Jignesh Gadgi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

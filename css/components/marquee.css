@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Marquee — "✦ PROJECT ✦ PROJECT" infinite scroll
+   Figma: "Project animation"
+   Sizes are in em so the star and spacing scale with the type size.
+   ========================================================================== */
+
+.marquee {
+  display: block;
+  overflow: hidden;
+  color: var(--color-gray-80);
+  user-select: none;
+  transition: color var(--duration) var(--ease-out);
+}
+
+a.marquee:hover,
+a.marquee:focus-visible {
+  color: var(--color-primary);
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+.marquee__group {
+  display: flex;
+  align-items: center;
+  gap: 0.4766em; /* 61px @ 128px */
+  padding-right: 0.4766em;
+}
+
+.marquee__star {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 0.7031em; /* 90px @ 128px */
+  height: 0.7031em;
+}
+
+.marquee__star img {
+  width: 92.34%; /* 83.1px inside the 90px box */
+  height: auto;
+}
+
+.marquee__text {
+  white-space: nowrap;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}

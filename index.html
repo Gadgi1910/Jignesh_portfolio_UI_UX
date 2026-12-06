@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jignesh Gadgi — Creative UI/UX Designer</title>
+    <meta
+      name="description"
+      content="Jignesh Gadgi is a UI/UX designer creating intuitive, user-friendly digital experiences."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jignesh Gadgi" />
+    <meta property="og:title" content="Jignesh Gadgi — Creative UI/UX Designer" />
+    <meta property="og:description" content="Jignesh Gadgi is a UI/UX designer creating intuitive, user-friendly digital experiences." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+      /* Before first paint: JS flag, and the 0–100% loader on the first page of a visit */
+      (function (root) {
+        var seen = false;
+        root.classList.add("js");
+        try {
+          seen = sessionStorage.getItem("jg-loaded") === "1";
+        } catch (error) {}
+        if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("has-loader");
+        }
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <script src="js/vendor/gsap.min.js" defer></script>
+    <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="js/animations/motion.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/animations/page-transition.js" defer></script>
+    <script src="js/animations/loader.js" defer></script>
+    <script src="js/animations/cursor.js" defer></script>
+    <script src="js/animations/scroll-animations.js" defer></script>
+    <script src="js/animations/interactions.js" defer></script>
+  </head>
+
+  <body class="page-home">
+    <a class="skip-link t-button" href="#main">SKIP TO CONTENT</a>
+    <div class="loader" aria-hidden="true">
+      <div class="container loader__inner">
+        <div class="loader__meta t-caption">
+          <span>Jignesh Gadgi</span>
+          <span>AI-Assisted Designer</span>
+        </div>
+        <div class="loader__footer">
+          <p class="loader__count"><span data-loader-count>0</span><span class="loader__percent">%</span></p>
+          <div class="loader__status t-caption">
+            <span data-loader-status>Loading</span>
+            <span>Portfolio 2026</span>
+          </div>
+          <div class="loader__bar"><span data-loader-bar></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="home">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="#home" aria-label="Jignesh — home">
+          <img src="assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+        </a>
+
+        <div class="site-header__utilities">
+          <p class="datetime t-caption">
+            <span data-date>Oct 14, 2026</span>
+            <span class="datetime__divider" aria-hidden="true">|</span>
+            <span data-time>10:42 AM</span>
+          </p>
+
+          <button
+            class="menu-toggle t-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu" aria-haspopup="dialog"
+            data-menu-toggle
+          >
+            <span class="menu-toggle__label">MENU</span>
+            <span class="menu-toggle__icon">
+              <img src="assets/icons/menu-duo-md.svg" width="24" height="24" alt="" />
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ================= Menu overlay ================= -->
+    <div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+      <div class="site-header">
+        <div class="container site-header__inner">
+          <a class="site-header__logo" href="index.html" aria-label="Jignesh — home">
+            <img src="assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+          </a>
+
+          <div class="site-header__utilities">
+            <p class="datetime t-caption">
+              <span data-date>Oct 14, 2026</span>
+              <span class="datetime__divider" aria-hidden="true">|</span>
+              <span data-time>10:42 AM</span>
+            </p>
+
+            <button class="menu-toggle t-nav" type="button" data-menu-close>
+              <span class="menu-toggle__label">Close</span>
+              <span class="menu-close__icon">
+                <img src="assets/icons/close-x.svg" width="24" height="24" alt="" />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container menu-overlay__body">
+        <div class="menu-overlay__context">
+          <div class="menu-overlay__identity">
+            <p class="menu-overlay__name t-h4">Jignesh Gadgi</p>
+            <p class="menu-overlay__muted t-caption">AI-Assisted Designer</p>
+          </div>
+        </div>
+
+        <nav class="menu-overlay__main" aria-label="Main">
+          <ul class="menu-links">
+            <li>
+              <a class="menu-link" href="index.html" aria-current="page">
+                <span class="menu-link__index t-caption">01</span>
+                <span class="menu-link__label t-nav-xl">Home</span>
+                <img class="menu-link__arrow" src="assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="pages/projects.html">
+                <span class="menu-link__index t-caption">02</span>
+                <span class="menu-link__label t-nav-xl">Projects</span>
+                <img class="menu-link__arrow" src="assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="pages/contact.html">
+                <span class="menu-link__index t-caption">03</span>
+                <span class="menu-link__label t-nav-xl">Contact Me</span>
+                <img class="menu-link__arrow" src="assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="pages/about.html">
+                <span class="menu-link__index t-caption">04</span>
+                <span class="menu-link__label t-nav-xl">About Me</span>
+                <img class="menu-link__arrow" src="assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-overlay__footer">
+        <div class="container menu-overlay__footer-inner">
+          <p class="menu-overlay__muted t-caption">© 2026 Jignesh Gadgi</p>
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- ================= Hero ================= -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <p class="status-badge t-label">
+            <img src="assets/icons/status-dot.svg" width="8" height="8" alt="" />
+            AVAILABLE
+          </p>
+
+          <div class="hero__top">
+            <div class="hero__avatar">
+              <img src="assets/images/profile-avatar.jpg" width="1000" height="1503" alt="Portrait of Jignesh Gadgi" />
+            </div>
+
+            <ul class="social-links hero__socials">
+              <li>
+                <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                  INSTAGRAM
+                </a>
+              </li>
+              <li>
+                <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                  LINKEDIN
+                </a>
+              </li>
+              <li>
+                <a class="social-link t-label" href="#">
+                  BEHANCE
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero__content">
+            <h1 class="hero__intro t-h1" id="hero-title">
+              Hey there, I’m<br />
+              Jignesh Gadgi
+            </h1>
+            <p class="hero__title t-h1 t-h1--strong">AI-ASSISTED DESIGNER</p>
+            <p class="hero__description t-body-lg">
+              I’m a UI/UX Designer with 3.5+ years of experience creating meaningful digital
+              experiences for web and mobile. I combine design thinking, Figma, and AI-assisted
+              workflows to turn ideas into intuitive interfaces, interactive prototypes, and
+              functional digital products.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= About ================= -->
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="container about__inner">
+          <div class="about__content">
+            <h2 class="about__title t-h2" id="about-title">About me</h2>
+
+            <p class="about__text t-body-lg">
+              Hi, I’m Jignesh Gadgi, a UI/UX Designer with over 3.5+ years of experience. I create
+              clean, user-friendly designs using tools like Figma and Adobe XD. I’m passionate about
+              turning ideas into great user experiences and always stay updated with the latest
+              design trends.
+            </p>
+
+            <dl class="about__stats">
+              <div class="about__stat">
+                <dt class="about__stat-label t-label">Projects Completed</dt>
+                <dd class="about__stat-value t-h4">25+</dd>
+              </div>
+              <div class="about__stat">
+                <dt class="about__stat-label t-label">Years of Experience</dt>
+                <dd class="about__stat-value t-h4">3.5+</dd>
+              </div>
+            </dl>
+
+            <a class="btn t-button about__cta" href="#">
+              DOWNLOAD RESUME
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+
+            <ul class="social-links about__socials">
+              <li>
+                <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                  INSTAGRAM
+                </a>
+              </li>
+              <li>
+                <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                  LINKEDIN
+                </a>
+              </li>
+              <li>
+                <a class="social-link t-label" href="#">
+                  BEHANCE
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about__media">
+            <div class="about__portrait">
+              <img src="assets/images/about-portrait.jpg" width="1200" height="1800" alt="Jignesh Gadgi seated in a yellow chair" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Projects ================= -->
+      <section class="projects section" id="projects" aria-labelledby="projects-title">
+        <img class="projects__decor" src="assets/images/projects-decor.png" width="1000" height="577" alt="" />
+
+        <h2 class="visually-hidden" id="projects-title">Projects</h2>
+
+        <a class="marquee projects__marquee t-display" href="pages/projects.html" aria-label="Explore all projects" data-cursor-label="Explore">
+          <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__group">
+              <span class="marquee__star"><img src="assets/icons/star-1.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+            </div>
+            <div class="marquee__group">
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+              <span class="marquee__star"><img src="assets/icons/star-2.svg" width="83.0976" height="83.0976" alt="" /></span>
+              <span class="marquee__text">PROJECT</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="container projects__inner">
+          <div class="project-grid projects__grid">
+            <a class="project-card" href="pages/gia-adhd-ai-focus.html">
+              <div class="project-card__media">
+                <img class="project-card__image" src="assets/images/projects/gia-adhd-ai-focus.jpg" width="1600" height="1200" alt="" loading="lazy" decoding="async" />
+                <span class="project-card__cta" aria-hidden="true">
+                  <img src="assets/icons/arrow-up-right-sm.svg" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="project-card__meta">
+                <h3 class="project-card__title t-h4">GIA - ADHD AI Focus</h3>
+                <p class="project-card__type t-body">Mobile App · UI/UX</p>
+              </div>
+            </a>
+
+            <a class="project-card project-grid__item--offset" href="pages/hausfinder.html">
+              <div class="project-card__media">
+                <img class="project-card__image" src="assets/images/projects/hausfinder.jpg" width="1800" height="1200" alt="" style="--image-position: 57% 50%" loading="lazy" decoding="async" />
+                <span class="project-card__cta" aria-hidden="true">
+                  <img src="assets/icons/arrow-up-right-sm.svg" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="project-card__meta">
+                <h3 class="project-card__title t-h4">HausFinder</h3>
+                <p class="project-card__type t-body">Website · Web Design</p>
+              </div>
+            </a>
+
+            <a class="project-card project-grid__item--featured" href="pages/lumancy.html">
+              <div class="project-card__media">
+                <img class="project-card__image" src="assets/images/projects/lumancy.jpg" width="1200" height="1800" alt="" loading="lazy" decoding="async" />
+                <span class="project-card__cta" aria-hidden="true">
+                  <img src="assets/icons/arrow-up-right-sm.svg" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="project-card__meta">
+                <h3 class="project-card__title t-h4">Lumancy</h3>
+                <p class="project-card__type t-body">Mobile App · UI/UX</p>
+              </div>
+            </a>
+
+            <a class="project-card" href="pages/rospark-capital.html">
+              <div class="project-card__media">
+                <img class="project-card__image" src="assets/images/projects/rospark-capital.jpg" width="1600" height="1200" alt="" loading="lazy" decoding="async" />
+                <span class="project-card__cta" aria-hidden="true">
+                  <img src="assets/icons/arrow-up-right-sm.svg" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="project-card__meta">
+                <h3 class="project-card__title t-h4">ROSPARK Capital</h3>
+                <p class="project-card__type t-body">Website · Web Design</p>
+              </div>
+            </a>
+
+            <a class="project-card project-grid__item--offset" href="pages/the-unlived-self.html">
+              <div class="project-card__media">
+                <img class="project-card__image" src="assets/images/projects/the-unlived-self.jpg" width="1600" height="1200" alt="" style="--image-position: 36% 50%" loading="lazy" decoding="async" />
+                <span class="project-card__cta" aria-hidden="true">
+                  <img src="assets/icons/arrow-up-right-sm.svg" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="project-card__meta">
+                <h3 class="project-card__title t-h4">The Unlived Self</h3>
+                <p class="project-card__type t-body">Website · Web Design</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="projects__more">
+            <a class="circle-btn" href="pages/projects.html">SEE ALL WORKS</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Contact invitation ================= -->
+      <section class="contact-cta contact-cta--dark section" id="contact" aria-labelledby="contact-title" data-cursor-theme="dark">
+        <div class="container contact-cta__inner">
+          <div class="contact-cta__text section-heading">
+            <p class="eyebrow t-eyebrow">HAVE AN IDEA IN MIND?</p>
+            <h2 class="contact-cta__title t-h2" id="contact-title">
+              Let’s create something<br />
+              meaningful together.
+            </h2>
+          </div>
+
+          <a class="btn t-button" href="pages/contact.html">
+            GET IN TOUCH
+            <span class="btn__icon" aria-hidden="true">
+              <img class="btn__arrow" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              <img class="btn__arrow btn__arrow--next" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <p class="site-footer__name t-brand">Jignesh Gadgi</p>
+            <p class="t-body-lg">
+              Let's build something amazing together. I'm always open to new projects and
+              collaborations.
+            </p>
+            <a class="btn t-button" href="pages/contact.html">
+              GET IN TOUCH
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <nav class="site-footer__nav t-nav" aria-label="Footer">
+            <a href="#home" aria-current="page">Home</a>
+            <a href="pages/about.html">About Us</a>
+            <a href="pages/projects.html">Projects</a>
+            <a href="pages/contact.html">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+
+          <p class="site-footer__copyright t-caption">© 2026 Jignesh Gadgi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

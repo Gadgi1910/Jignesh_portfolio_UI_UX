@@ -1,0 +1,23 @@
+/* ==========================================================================
+   Reveal helpers used by js/animations/scroll-animations.js
+   ========================================================================== */
+
+/* Words split for masked text reveals */
+.split-word {
+  display: inline-block;
+  overflow: hidden;
+  /* Room for descenders inside the mask */
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+  vertical-align: top;
+}
+
+.split-word__inner {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* Section anchors land clear of the top edge */
+section[id] {
+  scroll-margin-top: 24px;
+}

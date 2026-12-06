@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Design tokens — colours, spacing, radii, layout, motion
+   Typography tokens (families, sizes, weights, line heights, tracking)
+   live in typography/typography.css.
+   Rule of thumb: components use these tokens, never raw values.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ---------------------------------------------------------------- Colour */
+  --color-white: #ffffff; /* text / icons on orange */
+  --color-bg: #ffffff; /* page background */
+  --color-surface: #ffffff; /* cards, chips, inputs on focus */
+  --color-gray-5: #fafafa;
+  --color-gray-10: #f5f5f5;
+  --color-gray-20: #ebebeb;
+  --color-gray-30: #cccccc;
+  --color-gray-60: #666666;
+  --color-gray-70: #474747;
+  --color-gray-80: #252525;
+  --color-gray-90: #0d0d0d;
+  --color-project-title: #262626;
+
+  /* Brand orange: fills (buttons, chips, cursor, borders) */
+  --color-primary: #f94200;
+  --color-primary-hover: #e03b00;
+  --color-primary-soft: rgb(249 66 0 / 0.08);
+  /* Orange used as text on the page background: a touch deeper so small
+     labels keep 4.5:1 contrast on white and on the grey sections */
+  --color-primary-text: #c93800;
+
+  /* Tinted section backgrounds */
+  --surface-section: var(--color-gray-5);
+  --surface-footer: var(--color-gray-10);
+
+  /* Shadows */
+  --shadow-cta: 0 10px 24px -10px rgb(249 66 0 / 0.6), 0 2px 6px rgb(249 66 0 / 0.18);
+  --shadow-cta-hover: 0 18px 36px -12px rgb(249 66 0 / 0.65), 0 4px 10px rgb(249 66 0 / 0.2);
+
+  /* ---------------------------------------------------------------- Spacing
+     4px base, 8px rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 64px;
+  --space-10: 80px;
+  --space-11: 120px;
+  --space-12: 160px;
+
+  /* Vertical stacks — gaps between related pieces of content */
+  --stack-xs: var(--space-2); /* label ↔ value */
+  --stack-sm: var(--space-4); /* eyebrow ↔ heading, small heading ↔ text */
+  --stack-md: var(--space-5); /* heading ↔ paragraph, paragraph ↔ paragraph */
+  --stack-lg: var(--space-7); /* content ↔ CTA, between groups */
+  --stack-xl: clamp(var(--space-7), 4.444vw, var(--space-9)); /* major blocks */
+
+  /* ---------------------------------------------------------------- Radii */
+  --radius-xs: 6px;
+  --radius-sm: 12px; /* controls: buttons, chips, inputs */
+  --radius-md: 16px; /* thumbnails */
+  --radius-pill: 20px;
+  --radius-card: 24px; /* cards, portraits */
+  --radius-lg: 30px;
+  --radius-xl: 50px;
+  --radius-full: 100px;
+
+  /* ---------------------------------------------------------------- Layout */
+  --container-max: 1280px;
+  --gutter: clamp(16px, 5.556vw, 80px);
+  --measure: 640px; /* max width of intro / long-form paragraphs */
+  --split-gap: clamp(40px, 8.333vw, 120px); /* between side-by-side columns */
+  --intro-gap: clamp(32px, 3.333vw, 48px); /* page intro: label ↔ headline ↔ content */
+  --section-space: clamp(64px, 8.333vw, 120px); /* standard section padding */
+  --section-space-sm: clamp(56px, 6.944vw, 100px); /* tinted bands, footer */
+  --intro-space: clamp(40px, 5.556vw, 80px); /* first section under the header */
+  --header-height: 68px;
+  --control-height: 52px; /* buttons */
+  --control-height-sm: 44px; /* chips (min touch target) */
+
+  /* ---------------------------------------------------------------- Motion
+     Mirrored in js/animations/motion.js (Motion.dur / ease / stagger) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.87, 0, 0.13, 1);
+  --duration-fast: 0.2s;
+  --duration: 0.35s;
+  --duration-slow: 0.6s;
+}
+

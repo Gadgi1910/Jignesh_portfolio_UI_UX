@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Links — one underline animation for every standalone text link
+   (social links, footer navigation, email). Text style comes from
+   .t-label / .t-nav, so they are all uppercase.
+   The underline grows from the left on hover and leaves to the right.
+   ========================================================================== */
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.social-link,
+.site-footer__nav a,
+.contact-info__email {
+  position: relative;
+  display: inline-flex;
+  padding-bottom: var(--space-1);
+  color: var(--color-gray-80);
+  white-space: nowrap;
+  transition: color var(--duration) var(--ease-out);
+}
+
+.social-link::after,
+.site-footer__nav a::after,
+.contact-info__email::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.social-link:hover,
+.social-link:focus-visible,
+.site-footer__nav a:hover,
+.site-footer__nav a:focus-visible,
+.site-footer__nav a[aria-current="page"],
+.contact-info__email:hover,
+.contact-info__email:focus-visible {
+  color: var(--color-primary-text);
+}
+
+.social-link:hover::after,
+.social-link:focus-visible::after,
+.site-footer__nav a:hover::after,
+.site-footer__nav a:focus-visible::after,
+.site-footer__nav a[aria-current="page"]::after,
+.contact-info__email:hover::after,
+.contact-info__email:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}

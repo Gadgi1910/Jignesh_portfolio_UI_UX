@@ -1,0 +1,210 @@
+/* ==========================================================================
+   Menu overlay — full-screen navigation opened from the header MENU button
+   Figma: "Menu Page" (1:48)
+   ========================================================================== */
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background-color: var(--color-bg);
+}
+
+/* CSS entrance when GSAP is unavailable; GSAP drives it otherwise */
+html:not(.has-motion) .menu-overlay {
+  animation: menu-in var(--duration) var(--ease-out);
+}
+
+.menu-overlay[hidden] {
+  display: none;
+}
+
+body.is-menu-open {
+  overflow: hidden;
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Body: context column + links
+   -------------------------------------------------------------------------- */
+
+.menu-overlay__body {
+  display: flex;
+  flex: 1 0 auto;
+  gap: var(--space-9);
+  min-height: 700px;
+  padding-block: var(--space-8);
+}
+
+.menu-overlay__context {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: flex-end; /* name + role sit at the bottom */
+  width: 256px;
+  padding-top: var(--space-1);
+  padding-bottom: var(--space-4);
+}
+
+.menu-overlay__identity {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-xs);
+}
+
+.menu-overlay__name {
+  color: var(--color-gray-90);
+}
+
+.menu-overlay__muted {
+  color: var(--color-gray-60);
+}
+
+.menu-overlay__main {
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+/* Links */
+.menu-links {
+  border-top: 1px solid var(--color-gray-20);
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  min-height: clamp(80px, 9.167vw, 132px);
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-gray-20);
+}
+
+.menu-link__index {
+  flex-shrink: 0;
+  width: 24px;
+  color: var(--color-gray-60);
+  transition: color var(--duration) var(--ease-out);
+}
+
+/* Active page: orange index + label */
+.menu-link[aria-current="page"] .menu-link__index,
+.menu-link[aria-current="page"] .menu-link__label {
+  color: var(--color-primary-text);
+}
+
+.menu-link__label {
+  flex: 1 0 0;
+  min-width: 0;
+  color: var(--color-gray-90);
+  /* Hover uses the individual `translate` / `rotate` properties: GSAP owns
+     `transform` on these during the menu entrance, so the two never clash */
+  transition:
+    translate var(--duration) var(--ease-out),
+    color var(--duration) var(--ease-out);
+}
+
+.menu-link__arrow {
+  flex-shrink: 0;
+  transition: rotate var(--duration) var(--ease-out);
+}
+
+.menu-link:hover .menu-link__label,
+.menu-link:focus-visible .menu-link__label {
+  color: var(--color-primary-text);
+  translate: var(--space-3) 0;
+}
+
+.menu-link:hover .menu-link__index,
+.menu-link:focus-visible .menu-link__index {
+  color: var(--color-primary-text);
+}
+
+.menu-link:hover .menu-link__arrow,
+.menu-link:focus-visible .menu-link__arrow {
+  rotate: 45deg;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.menu-overlay__footer {
+  border-top: 1px solid var(--color-gray-20);
+}
+
+.menu-overlay__footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: clamp(88px, 9.167vw, 132px);
+}
+
+.menu-overlay__footer .social-links {
+  gap: var(--space-6);
+}
+
+@media (max-width: 900px) {
+  .menu-overlay__body {
+    flex-direction: column;
+    gap: var(--space-7);
+    min-height: 0;
+    padding-block: var(--space-6);
+  }
+
+  .menu-overlay__context {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: var(--space-4);
+    width: 100%;
+    padding: 0;
+  }
+
+  .menu-overlay__identity {
+    text-align: right;
+  }
+}
+
+@media (max-width: 640px) {
+  .menu-overlay__context {
+    display: none;
+  }
+
+  .menu-link {
+    gap: var(--space-4);
+  }
+
+  .menu-link__arrow {
+    width: 24px;
+    height: 24px;
+  }
+
+  .menu-overlay__footer-inner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    justify-content: center;
+    padding-block: var(--space-5);
+  }
+
+  .menu-overlay__footer .social-links {
+    gap: var(--space-5);
+  }
+}

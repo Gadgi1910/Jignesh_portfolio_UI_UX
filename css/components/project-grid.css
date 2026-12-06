@@ -1,0 +1,41 @@
+/* ==========================================================================
+   Project grid — staggered layout: pair (right card offset) + featured
+   Figma: "Staggered portfolio" / "Project pair" / "Featured project"
+   Set --project-grid-row-gap on the grid to tune vertical rhythm.
+   ========================================================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 542px));
+  justify-content: space-between;
+  row-gap: var(--project-grid-row-gap, var(--space-12));
+  column-gap: var(--space-7);
+}
+
+.project-grid__item--offset {
+  margin-top: var(--space-12);
+}
+
+.project-grid__item--featured {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+.project-grid > [hidden] {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-9);
+  }
+
+  .project-grid > .project-card {
+    justify-self: center;
+  }
+
+  .project-grid__item--offset {
+    margin-top: 0;
+  }
+}

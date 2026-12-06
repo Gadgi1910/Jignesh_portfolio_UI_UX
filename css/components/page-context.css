@@ -1,0 +1,12 @@
+/* ==========================================================================
+   Page context — breadcrumb eyebrow + availability badge row
+   Figma: "Page context" / "Contact context"
+   ========================================================================== */
+
+.page-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}

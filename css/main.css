@@ -1,0 +1,36 @@
+/* ==========================================================================
+   Shared stylesheet — imports in cascade order
+   base → typography → components
+   Each page links this file plus its own css/pages/<page>.css.
+   ========================================================================== */
+
+/* Base */
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("base/layout.css");
+
+/* Typography */
+@import url("typography/typography.css");
+
+/* Components */
+@import url("components/button.css");
+@import url("components/social-links.css");
+@import url("components/header.css");
+@import url("components/menu-overlay.css");
+@import url("components/marquee.css");
+@import url("components/project-card.css");
+@import url("components/project-grid.css");
+@import url("components/filter-chip.css");
+@import url("components/circle-button.css");
+@import url("components/contact-cta.css");
+@import url("components/footer.css");
+@import url("components/status-badge.css");
+@import url("components/eyebrow.css");
+@import url("components/page-context.css");
+@import url("components/form.css");
+
+/* Animations */
+@import url("animations/reveal.css");
+@import url("animations/cursor.css");
+@import url("animations/page-transition.css");
+@import url("animations/loader.css");

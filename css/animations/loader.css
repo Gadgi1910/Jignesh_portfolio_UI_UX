@@ -1,0 +1,109 @@
+/* ==========================================================================
+   Website loader — light screen with a 0–100% counter and orange bar
+   Shown on the first page of a visit: the inline <head> script adds
+   html.has-loader (skipped with reduced motion). js/animations/loader.js
+   drives the count from real loading; the fallback animation hides the
+   loader if scripts never run.
+   ========================================================================== */
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: none;
+  background-color: var(--color-bg);
+  color: var(--color-gray-90);
+}
+
+html.has-loader {
+  overflow: hidden; /* no scrolling under the loader */
+}
+
+html.has-loader .loader {
+  display: flex;
+  animation: loader-fallback var(--duration-slow) var(--ease-out) 8s forwards;
+}
+
+html.has-loader .loader.is-ready {
+  animation: none;
+}
+
+/* The loader replaces the page-transition curtain on first load */
+html.has-loader .page-transition {
+  display: none;
+}
+
+@keyframes loader-fallback {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.loader__inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.loader__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  color: var(--color-gray-60);
+}
+
+.loader__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* Big counter: 0–100% */
+.loader__count {
+  display: flex;
+  align-items: flex-start;
+  font-family: var(--font-display);
+  font-size: clamp(96px, 17vw, 240px);
+  font-weight: var(--fw-semibold);
+  font-variant-numeric: tabular-nums;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+}
+
+.loader__percent {
+  margin-left: 0.04em;
+  font-size: 0.4em;
+  line-height: 1.1;
+  letter-spacing: 0;
+  color: var(--color-primary);
+}
+
+.loader__status {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  color: var(--color-gray-60);
+}
+
+/* Progress bar */
+.loader__bar {
+  height: 2px;
+  overflow: hidden;
+  background-color: var(--color-gray-20);
+}
+
+.loader__bar span {
+  display: block;
+  height: 100%;
+  background-color: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader {
+    display: none !important;
+  }
+}

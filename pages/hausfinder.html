@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HausFinder - Property Listing — Jignesh Gadgi</title>
+    <meta
+      name="description"
+      content="HausFinder case study: a real estate property listing platform designed by Jignesh Gadgi."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Jignesh Gadgi" />
+    <meta property="og:title" content="HausFinder - Property Listing — Jignesh Gadgi" />
+    <meta property="og:description" content="HausFinder case study: a real estate property listing platform designed by Jignesh Gadgi." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+      /* Before first paint: JS flag, and the 0–100% loader on the first page of a visit */
+      (function (root) {
+        var seen = false;
+        root.classList.add("js");
+        try {
+          seen = sessionStorage.getItem("jg-loaded") === "1";
+        } catch (error) {}
+        if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("has-loader");
+        }
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/case-study.css" />
+    <script src="../js/vendor/gsap.min.js" defer></script>
+    <script src="../js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="../js/animations/motion.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/animations/page-transition.js" defer></script>
+    <script src="../js/animations/loader.js" defer></script>
+    <script src="../js/animations/cursor.js" defer></script>
+    <script src="../js/animations/scroll-animations.js" defer></script>
+    <script src="../js/animations/interactions.js" defer></script>
+  </head>
+
+  <body class="page-case-study">
+    <a class="skip-link t-button" href="#main">SKIP TO CONTENT</a>
+    <div class="loader" aria-hidden="true">
+      <div class="container loader__inner">
+        <div class="loader__meta t-caption">
+          <span>Jignesh Gadgi</span>
+          <span>AI-Assisted Designer</span>
+        </div>
+        <div class="loader__footer">
+          <p class="loader__count"><span data-loader-count>0</span><span class="loader__percent">%</span></p>
+          <div class="loader__status t-caption">
+            <span data-loader-status>Loading</span>
+            <span>Portfolio 2026</span>
+          </div>
+          <div class="loader__bar"><span data-loader-bar></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+          <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+        </a>
+
+        <div class="site-header__utilities">
+          <p class="datetime t-caption">
+            <span data-date>Oct 14, 2026</span>
+            <span class="datetime__divider" aria-hidden="true">|</span>
+            <span data-time>10:42 AM</span>
+          </p>
+
+          <button
+            class="menu-toggle t-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu" aria-haspopup="dialog"
+            data-menu-toggle
+          >
+            <span class="menu-toggle__label">MENU</span>
+            <span class="menu-toggle__icon">
+              <img src="../assets/icons/menu-duo-md.svg" width="24" height="24" alt="" />
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ================= Menu overlay ================= -->
+    <div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+      <div class="site-header">
+        <div class="container site-header__inner">
+          <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+            <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+          </a>
+
+          <div class="site-header__utilities">
+            <p class="datetime t-caption">
+              <span data-date>Oct 14, 2026</span>
+              <span class="datetime__divider" aria-hidden="true">|</span>
+              <span data-time>10:42 AM</span>
+            </p>
+
+            <button class="menu-toggle t-nav" type="button" data-menu-close>
+              <span class="menu-toggle__label">Close</span>
+              <span class="menu-close__icon">
+                <img src="../assets/icons/close-x.svg" width="24" height="24" alt="" />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container menu-overlay__body">
+        <div class="menu-overlay__context">
+          <div class="menu-overlay__identity">
+            <p class="menu-overlay__name t-h4">Jignesh Gadgi</p>
+            <p class="menu-overlay__muted t-caption">AI-Assisted Designer</p>
+          </div>
+        </div>
+
+        <nav class="menu-overlay__main" aria-label="Main">
+          <ul class="menu-links">
+            <li>
+              <a class="menu-link" href="../index.html">
+                <span class="menu-link__index t-caption">01</span>
+                <span class="menu-link__label t-nav-xl">Home</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="projects.html">
+                <span class="menu-link__index t-caption">02</span>
+                <span class="menu-link__label t-nav-xl">Projects</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="contact.html">
+                <span class="menu-link__index t-caption">03</span>
+                <span class="menu-link__label t-nav-xl">Contact Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="about.html">
+                <span class="menu-link__index t-caption">04</span>
+                <span class="menu-link__label t-nav-xl">About Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-overlay__footer">
+        <div class="container menu-overlay__footer-inner">
+          <p class="menu-overlay__muted t-caption">© 2026 Jignesh Gadgi</p>
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- ================= Project introduction ================= -->
+      <section class="case-intro" aria-labelledby="case-title">
+        <div class="container case-intro__inner">
+          <a class="back-link t-label" href="projects.html">
+            <img class="back-link__icon" src="../assets/icons/arrow-left-sm.svg" width="24" height="24" alt="" />
+            ALL PROJECTS
+          </a>
+
+          <div class="case-intro__heading">
+            <h1 class="case-intro__title t-h1" id="case-title">HausFinder - Property Listing</h1>
+            <p class="case-intro__disciplines t-body-lg">
+              Website · Web Design
+            </p>
+          </div>
+
+          <dl class="case-facts">
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">ROLE</dt>
+              <dd class="t-body-lg">UI/UX Designer</dd>
+            </div>
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">INDUSTRY</dt>
+              <dd class="t-body-lg">Real Estate · Property Technology</dd>
+            </div>
+            <div class="case-fact">
+              <dt class="case-fact__label t-label">TOOLS</dt>
+              <dd class="t-body-lg">Figma, AI (Chat GPT, Claude)</dd>
+            </div>
+          </dl>
+
+          <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/hero.jpg" alt="HausFinder home page shown on a laptop" width="1280" height="768" fetchpriority="high" /></div>
+        </div>
+      </section>
+
+      <!-- ================= Case study narrative ================= -->
+      <section class="case-story case-story--tight" aria-label="Case study">
+        <div class="container case-story__inner">
+          <div class="case-section case-section--divided">
+            <div class="case-section__title">
+              <h2 class="t-h3">Project Overview</h2>
+              <a
+                class="btn t-button"
+                href="https://hausfinder.com.sb/"
+                target="_blank"
+                rel="noopener"
+              >
+                LIVE LINK
+                <span class="btn__icon" aria-hidden="true">
+                  <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                  <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                </span>
+              </a>
+            </div>
+            <div class="case-section__copy">
+              <p class="t-body-lg">
+                The Real Estate Property Listing Platform is a centralized digital marketplace designed to
+                connect property seekers with property owners and landlords through a simple,
+                transparent, and user-friendly experience.
+              </p>
+              <p class="t-body-lg">
+                The platform supports residential and commercial properties for rent or sale, allowing
+                visitors to explore listings, review property details, compare amenities, and submit
+                inquiries. It includes dedicated Landlord, Tenant, and Admin Consoles to manage property
+                listings, track inquiries, maintain user profiles, and review property submissions.
+              </p>
+              <p class="t-body-lg">
+                The overall design focuses on simplifying property discovery, improving trust, and
+                creating a consistent experience across desktop, tablet, and mobile devices.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-section">
+            <div class="case-section__title">
+              <h2 class="t-h3">Problem &amp; Solution</h2>
+            </div>
+            <div class="case-section__copy">
+              <p class="t-body-lg">
+                People with ADHD often find it difficult to start large tasks, maintain focus, manage
+                distractions, and stay consistent with daily routines. Many traditional productivity apps
+                rely on rigid workflows, overloaded dashboards, and generic task-management systems,
+                which can create even more cognitive load. The challenge was to design a feature-rich
+                productivity experience that supports focus, planning, habits, reflection, and progress
+                without making the product feel complicated or overwhelming.
+              </p>
+              <p class="t-body-lg">
+                GIA was designed as a personalized AI-powered focus companion that helps users move
+                forward one manageable step at a time. The experience combines AI task breakdown,
+                personalized onboarding, Pomodoro focus sessions, focus music, habit tracking,
+                journaling, community support, and progress-based achievements within one calm and
+                consistent interface. By reducing unnecessary decisions and keeping the next action
+                clear, GIA helps users build momentum without adding extra pressure.
+              </p>
+            </div>
+          </div>
+
+          <div class="case-gallery">
+            <div class="case-gallery__row">
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/tile-typography.jpg" alt="Typography and colours: the Figtree font and the HausFinder palette" width="628" height="698" loading="lazy" /></div>
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/tile-logos.jpg" alt="HausFinder logo on navy, green and gradient backgrounds above a family holding an Our first home sign" width="628" height="698" loading="lazy" /></div>
+            </div>
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/family.jpg" alt="Family outside a house with feature cards for Wide Property Selection and Transparent Pricing" width="1280" height="768" loading="lazy" /></div>
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/showcase.jpg" alt="Full-length HausFinder home page designs: search hero, property listings, about, process, FAQs and footer" width="1280" height="1978" loading="lazy" /></div>
+            <div class="case-gallery__row">
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/laptop-1.jpg" alt="HausFinder property listings on a laptop" width="628" height="698" loading="lazy" /></div>
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/laptop-2.jpg" alt="A HausFinder property page scrolling out of a laptop screen" width="628" height="698" loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Landlord console ================= -->
+      <section class="case-showcase case-showcase--gallery" aria-labelledby="landlord-title">
+        <div class="container">
+          <h2 class="case-showcase__title t-h3" id="landlord-title">Glimpse of Landlord</h2>
+
+          <div class="case-gallery">
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/landlord-tablet.jpg" alt="Landlord dashboard on a tablet held in two hands" width="1280" height="858" loading="lazy" /></div>
+            <div class="case-gallery__row">
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/landlord-1.jpg" alt="Landlord property detail page with recent inquiries on a laptop" width="628" height="698" loading="lazy" /></div>
+              <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/landlord-2.jpg" alt="Property details card with Remove, Edit and View Inquiries actions" width="628" height="698" loading="lazy" /></div>
+            </div>
+            <div class="case-art case-art--image"><img src="../assets/images/case-studies/hausfinder/landlord-laptop.jpg" alt="Landlord property table on a laptop" width="1280" height="698" loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ================= Next project ================= -->
+      <section class="next-project" aria-labelledby="next-project-title">
+        <div class="container next-project__inner">
+          <p class="eyebrow t-eyebrow">NEXT PROJECT</p>
+          <a class="next-project__link" href="lumancy.html" data-cursor-label="Next">
+            <span class="next-project__identity">
+              <span class="next-project__title t-h2" id="next-project-title">Lumancy</span>
+              <span class="t-body-lg">Mobile App · UI/UX</span>
+            </span>
+            <img class="next-project__arrow" src="../assets/icons/arrow-right-lg.svg" width="48" height="48" alt="" />
+          </a>
+        </div>
+      </section>
+
+      <!-- ================= Contact invitation ================= -->
+      <section class="contact-cta contact-cta--dark section" id="contact" aria-labelledby="contact-title" data-cursor-theme="dark">
+        <div class="container contact-cta__inner">
+          <div class="contact-cta__text section-heading">
+            <p class="eyebrow t-eyebrow">HAVE AN IDEA IN MIND?</p>
+            <h2 class="contact-cta__title t-h2" id="contact-title">
+              Let’s create something<br />
+              meaningful together.
+            </h2>
+          </div>
+
+          <a class="btn t-button" href="contact.html">
+            GET IN TOUCH
+            <span class="btn__icon" aria-hidden="true">
+              <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <p class="site-footer__name t-brand">Jignesh Gadgi</p>
+            <p class="t-body-lg">
+              Let's build something amazing together. I'm always open to new projects and
+              collaborations.
+            </p>
+            <a class="btn t-button" href="contact.html">
+              GET IN TOUCH
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <nav class="site-footer__nav t-nav" aria-label="Footer">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+
+          <p class="site-footer__copyright t-caption">© 2026 Jignesh Gadgi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

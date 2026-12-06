@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Form fields — label + input / select / textarea
+   Figma: "Form field" / "Input"
+   ========================================================================== */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-xs);
+  min-width: 0;
+}
+
+.form-label {
+  color: var(--color-gray-80);
+}
+
+.form-control {
+  width: 100%;
+  height: 64px;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--color-gray-20);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-gray-5);
+  color: var(--color-gray-80);
+  transition:
+    border-color var(--duration) var(--ease-out),
+    background-color var(--duration) var(--ease-out);
+}
+
+.form-control::placeholder {
+  color: var(--color-gray-60);
+  opacity: 1;
+}
+
+.form-control:hover {
+  border-color: var(--color-gray-30);
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-primary-soft);
+}
+
+.form-control:focus-visible {
+  outline: none;
+}
+
+textarea.form-control {
+  height: 180px;
+  resize: vertical;
+}
+
+/* Select: native control with the design's "⌄" glyph */
+.form-select {
+  position: relative;
+}
+
+.form-select .form-control {
+  padding-right: var(--space-8);
+  appearance: none;
+  cursor: pointer;
+}
+
+.form-select .form-control:invalid {
+  color: var(--color-gray-60);
+}
+
+.form-select__icon {
+  position: absolute;
+  top: 50%;
+  right: var(--space-5);
+  transform: translateY(-60%);
+  color: var(--color-gray-80);
+  pointer-events: none;
+}

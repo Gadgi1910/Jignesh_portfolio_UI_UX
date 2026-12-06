@@ -1,0 +1,43 @@
+/* ==========================================================================
+   Circle button — "SEE ALL WORKS" / "LOAD MORE"
+   Figma: "Button" (outlined, rounded-100)
+   Same type, timing and orange hover as .btn.
+   ========================================================================== */
+
+.circle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(160px, 12.083vw, 174px);
+  aspect-ratio: 1;
+  padding: var(--space-4);
+  border: 1px solid var(--color-gray-90);
+  border-radius: var(--radius-full);
+  font-family: var(--font-ui);
+  font-size: var(--fs-button);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-ui);
+  letter-spacing: var(--ls-ui);
+  text-transform: uppercase;
+  color: var(--color-gray-80);
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration) var(--ease-out),
+    border-color var(--duration) var(--ease-out),
+    color var(--duration) var(--ease-out),
+    box-shadow var(--duration) var(--ease-out);
+}
+
+.circle-btn--muted {
+  border-color: var(--color-gray-80);
+  background-color: var(--color-surface);
+}
+
+.circle-btn:hover,
+.circle-btn:focus-visible {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-cta-hover);
+}

@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Projects page — introduction, filters, staggered listing, load more
+   Figma: "Project Listing" (1:205)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Introduction
+   -------------------------------------------------------------------------- */
+
+.portfolio-intro {
+  padding-block: var(--intro-space);
+}
+
+.portfolio-intro__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--intro-gap);
+}
+
+.portfolio-intro__title {
+  color: var(--color-gray-80);
+}
+
+.portfolio-intro__context {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.portfolio-intro__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-sm);
+  max-width: var(--measure);
+}
+
+.portfolio-intro__note {
+  color: var(--color-gray-60);
+}
+
+@media (max-width: 768px) {
+  .portfolio-intro__context {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Filters
+   -------------------------------------------------------------------------- */
+
+.portfolio-filters {
+  padding-bottom: var(--stack-xl);
+}
+
+.portfolio-filters__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-5);
+}
+
+/* --------------------------------------------------------------------------
+   Load more
+   -------------------------------------------------------------------------- */
+
+.portfolio-list {
+  padding-bottom: var(--section-space);
+}
+
+.portfolio-more {
+  display: flex;
+  justify-content: center;
+  padding-bottom: var(--section-space);
+}
+
+.portfolio-more[hidden] {
+  display: none;
+}

@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Site footer
+   Figma: "Footer". Link underline lives in social-links.css.
+   ========================================================================== */
+
+.site-footer {
+  padding-block: var(--section-space-sm) var(--space-7);
+  background-color: var(--surface-footer);
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-xl);
+}
+
+.site-footer__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-7);
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--stack-md);
+  max-width: 400px;
+}
+
+.site-footer__name {
+  color: var(--color-gray-90);
+}
+
+.site-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5) var(--space-7);
+}
+
+.site-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-gray-20);
+}
+
+.site-footer__copyright {
+  color: var(--color-gray-60);
+}
+
+@media (max-width: 768px) {
+  .site-footer__top,
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

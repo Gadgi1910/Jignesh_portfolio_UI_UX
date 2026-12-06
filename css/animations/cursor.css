@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Custom cursor — dot + follower ring with "View Project" / "Explore" label
+   Enabled by js/animations/cursor.js only on fine pointers without
+   reduced-motion; it adds html.has-cursor.
+   ========================================================================== */
+
+.cursor {
+  display: none;
+}
+
+html.has-cursor .cursor {
+  display: block;
+}
+
+html.has-cursor,
+html.has-cursor * {
+  cursor: none !important;
+}
+
+/* Text entry keeps the native caret */
+html.has-cursor input,
+html.has-cursor textarea,
+html.has-cursor select {
+  cursor: auto !important;
+}
+
+.cursor__dot,
+.cursor__ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 300;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+}
+
+.cursor__dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background-color: var(--color-primary);
+}
+
+.cursor__ring {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border: 1px solid var(--color-gray-90);
+  transition:
+    width 0.45s var(--ease-out),
+    height 0.45s var(--ease-out),
+    margin 0.45s var(--ease-out),
+    background-color 0.45s var(--ease-out),
+    border-color 0.45s var(--ease-out);
+}
+
+.cursor__label {
+  font-family: var(--font-ui);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-ui);
+  text-transform: uppercase;
+  color: var(--color-white);
+  white-space: nowrap;
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 0.3s var(--ease-out),
+    transform 0.3s var(--ease-out);
+}
+
+/* Hovering links and buttons: soft orange halo; multiply keeps the text
+   under it readable and tints orange buttons instead of washing them out */
+.cursor.is-hover .cursor__ring {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  border-color: var(--color-primary);
+  background-color: rgb(249 66 0 / 0.14);
+  mix-blend-mode: multiply;
+}
+
+.cursor.is-hover .cursor__dot {
+  opacity: 0 !important;
+}
+
+/* Hovering a labelled target: solid orange disc with text */
+.cursor.is-label .cursor__ring {
+  width: 104px;
+  height: 104px;
+  margin: -52px 0 0 -52px;
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-cta);
+}
+
+.cursor.is-label .cursor__label {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.cursor.is-label .cursor__dot,
+.cursor.is-hidden .cursor__dot,
+.cursor.is-hidden .cursor__ring {
+  opacity: 0 !important;
+}
+
+/* Over dark sections ([data-cursor-theme="dark"]): light ring, glowing halo */
+.cursor.is-on-dark .cursor__ring {
+  border-color: rgb(255 255 255 / 0.85);
+}
+
+.cursor.is-on-dark.is-hover .cursor__ring {
+  mix-blend-mode: screen;
+}

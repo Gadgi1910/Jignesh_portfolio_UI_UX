@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Jignesh Gadgi</title>
+    <meta
+      name="description"
+      content="Get in touch with Jignesh Gadgi about a project, an idea or a design challenge."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jignesh Gadgi" />
+    <meta property="og:title" content="Contact — Jignesh Gadgi" />
+    <meta property="og:description" content="Get in touch with Jignesh Gadgi about a project, an idea or a design challenge." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+      /* Before first paint: JS flag, and the 0–100% loader on the first page of a visit */
+      (function (root) {
+        var seen = false;
+        root.classList.add("js");
+        try {
+          seen = sessionStorage.getItem("jg-loaded") === "1";
+        } catch (error) {}
+        if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("has-loader");
+        }
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/contact.css" />
+    <script src="../js/vendor/gsap.min.js" defer></script>
+    <script src="../js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="../js/animations/motion.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/animations/page-transition.js" defer></script>
+    <script src="../js/animations/loader.js" defer></script>
+    <script src="../js/animations/cursor.js" defer></script>
+    <script src="../js/animations/scroll-animations.js" defer></script>
+    <script src="../js/animations/interactions.js" defer></script>
+    <script src="../js/pages/contact.js" defer></script>
+  </head>
+
+  <body class="page-contact">
+    <a class="skip-link t-button" href="#main">SKIP TO CONTENT</a>
+    <div class="loader" aria-hidden="true">
+      <div class="container loader__inner">
+        <div class="loader__meta t-caption">
+          <span>Jignesh Gadgi</span>
+          <span>AI-Assisted Designer</span>
+        </div>
+        <div class="loader__footer">
+          <p class="loader__count"><span data-loader-count>0</span><span class="loader__percent">%</span></p>
+          <div class="loader__status t-caption">
+            <span data-loader-status>Loading</span>
+            <span>Portfolio 2026</span>
+          </div>
+          <div class="loader__bar"><span data-loader-bar></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+          <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+        </a>
+
+        <div class="site-header__utilities">
+          <p class="datetime t-caption">
+            <span data-date>Oct 14, 2026</span>
+            <span class="datetime__divider" aria-hidden="true">|</span>
+            <span data-time>10:42 AM</span>
+          </p>
+
+          <button
+            class="menu-toggle t-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu" aria-haspopup="dialog"
+            data-menu-toggle
+          >
+            <span class="menu-toggle__label">MENU</span>
+            <span class="menu-toggle__icon">
+              <img src="../assets/icons/menu-duo-md.svg" width="24" height="24" alt="" />
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ================= Menu overlay ================= -->
+    <div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+      <div class="site-header">
+        <div class="container site-header__inner">
+          <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+            <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+          </a>
+
+          <div class="site-header__utilities">
+            <p class="datetime t-caption">
+              <span data-date>Oct 14, 2026</span>
+              <span class="datetime__divider" aria-hidden="true">|</span>
+              <span data-time>10:42 AM</span>
+            </p>
+
+            <button class="menu-toggle t-nav" type="button" data-menu-close>
+              <span class="menu-toggle__label">Close</span>
+              <span class="menu-close__icon">
+                <img src="../assets/icons/close-x.svg" width="24" height="24" alt="" />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container menu-overlay__body">
+        <div class="menu-overlay__context">
+          <div class="menu-overlay__identity">
+            <p class="menu-overlay__name t-h4">Jignesh Gadgi</p>
+            <p class="menu-overlay__muted t-caption">AI-Assisted Designer</p>
+          </div>
+        </div>
+
+        <nav class="menu-overlay__main" aria-label="Main">
+          <ul class="menu-links">
+            <li>
+              <a class="menu-link" href="../index.html">
+                <span class="menu-link__index t-caption">01</span>
+                <span class="menu-link__label t-nav-xl">Home</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="projects.html">
+                <span class="menu-link__index t-caption">02</span>
+                <span class="menu-link__label t-nav-xl">Projects</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="contact.html" aria-current="page">
+                <span class="menu-link__index t-caption">03</span>
+                <span class="menu-link__label t-nav-xl">Contact Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="about.html">
+                <span class="menu-link__index t-caption">04</span>
+                <span class="menu-link__label t-nav-xl">About Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-overlay__footer">
+        <div class="container menu-overlay__footer-inner">
+          <p class="menu-overlay__muted t-caption">© 2026 Jignesh Gadgi</p>
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- ================= Introduction ================= -->
+      <section class="contact-intro" aria-labelledby="contact-intro-title">
+        <div class="container contact-intro__inner">
+          <div class="page-context">
+            <p class="eyebrow t-eyebrow">CONTACT US / LET’S TALK</p>
+            <p class="status-badge t-label">
+              <img src="../assets/icons/status-dot.svg" width="8" height="8" alt="" />
+              AVAILABLE
+            </p>
+          </div>
+
+          <h1 class="contact-intro__title t-h1" id="contact-intro-title">
+            Great experiences<br />
+            start with a conversation.
+          </h1>
+
+          <p class="contact-intro__text t-body-lg">
+            Have an idea, a project or a design challenge? I’d love to hear about it. Tell me what you
+            have in mind and let’s explore it together.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= Contact workspace ================= -->
+      <section class="contact-workspace" aria-label="Contact details and enquiry form">
+        <div class="container contact-workspace__inner">
+          <aside class="contact-info">
+            <div class="contact-info__note">
+              <h2 class="t-h3">
+                Open to ideas.<br />
+                Ready to listen.
+              </h2>
+              <p class="t-body-lg">
+                I’m always open to new projects and collaborations, from early concepts to thoughtful
+                digital interfaces.
+              </p>
+            </div>
+
+            <div class="contact-info__social">
+              <p class="eyebrow t-eyebrow">FIND ME ONLINE</p>
+              <ul class="social-links">
+                <li>
+                  <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                    INSTAGRAM
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                    LINKEDIN
+                  </a>
+                </li>
+                <li>
+                  <a class="social-link t-label" href="#">
+                    BEHANCE
+                  </a>
+                </li>
+              </ul>
+              <p class="contact-info__social-text t-body-lg">
+                Explore my work and connect with me on Instagram, LinkedIn or Behance.
+              </p>
+              <a class="contact-info__email t-label" href="mailto:jigneshgadgi1929@gmail.com">jigneshgadgi1929@gmail.com</a>
+            </div>
+
+            <div class="contact-info__tip">
+              <p class="eyebrow t-eyebrow">A GOOD PLACE TO START</p>
+              <p class="t-body-lg">
+                Share a little about your idea, the kind of design you need and any timing you have in
+                mind.
+              </p>
+            </div>
+          </aside>
+
+          <!-- Sends through the visitor's email app (js/pages/contact.js builds the email).
+               To receive messages without that step, point "action" at a form service such as Formspree. -->
+          <form class="enquiry-form" id="enquiry" action="mailto:jigneshgadgi1929@gmail.com" method="post" enctype="text/plain" aria-labelledby="enquiry-title" data-enquiry-form>
+            <h2 class="t-h3" id="enquiry-title">Tell me about your project.</h2>
+
+            <div class="enquiry-form__row">
+              <div class="form-field">
+                <label class="form-label t-label" for="name">Name</label>
+                <input class="form-control t-input" id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label t-label" for="email">Email</label>
+                <input class="form-control t-input" id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label t-label" for="project-type">Project type</label>
+              <div class="form-select">
+                <select class="form-control t-input" id="project-type" name="project_type" aria-describedby="project-type-hint" required>
+                  <option value="" disabled selected hidden>Select a project type</option>
+                  <option value="ui-ux">UI/UX design</option>
+                  <option value="web">Web design</option>
+                  <option value="app">App design</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-select__icon t-input" aria-hidden="true">⌄</span>
+              </div>
+            </div>
+
+            <p class="enquiry-form__hint t-body-sm" id="project-type-hint">UI/UX design  /  Web design  /  App design  /  Other</p>
+
+            <div class="form-field">
+              <label class="form-label t-label" for="message">Message</label>
+              <textarea class="form-control t-input" id="message" name="message" placeholder="Tell me about your idea…" required></textarea>
+            </div>
+
+            <div class="enquiry-form__actions">
+              <button class="btn t-button" type="submit">
+                SEND MESSAGE
+                <span class="btn__icon" aria-hidden="true">
+                  <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                  <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                </span>
+              </button>
+              <p class="enquiry-form__note t-body-sm" data-form-status role="status">Please include your email so I can get back to you.</p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <p class="site-footer__name t-brand">Jignesh Gadgi</p>
+            <p class="t-body-lg">
+              Let's build something amazing together. I'm always open to new projects and
+              collaborations.
+            </p>
+            <a class="btn t-button" href="#enquiry">
+              GET IN TOUCH
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <nav class="site-footer__nav t-nav" aria-label="Footer">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" aria-current="page">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+
+          <p class="site-footer__copyright t-caption">© 2026 Jignesh Gadgi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

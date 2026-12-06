@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Project card — thumbnail, hover arrow, name + design type
+   Figma: "Portfolio"
+   With GSAP active (html.has-motion) zoom, tilt and the arrow are animated
+   in js/animations/interactions.js; the CSS hover below is the fallback.
+   ========================================================================== */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  width: 100%;
+  max-width: 542px;
+  perspective: 1200px;
+}
+
+.project-card__media {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background-color: var(--color-gray-10);
+  transform-style: preserve-3d;
+}
+
+.project-card__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Per-card focal point (inline --image-position), centred by default */
+  object-position: var(--image-position, 50% 50%);
+  transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.project-card__cta {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-primary);
+  box-shadow: var(--shadow-cta);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.8);
+  transition:
+    opacity var(--duration) var(--ease-out),
+    transform var(--duration) var(--ease-out);
+}
+
+html:not(.has-motion) .project-card:hover .project-card__image,
+html:not(.has-motion) .project-card:focus-visible .project-card__image {
+  transform: scale(1.04);
+}
+
+html:not(.has-motion) .project-card:hover .project-card__cta,
+html:not(.has-motion) .project-card:focus-visible .project-card__cta {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* GSAP owns these transforms; CSS transitions would make them lag */
+html.has-motion .project-card__image,
+html.has-motion .project-card__cta {
+  transition: none;
+}
+
+.project-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+/* Project names read as names: sentence case, not uppercase */
+.project-card__title {
+  text-transform: none;
+  letter-spacing: -0.01em;
+  color: var(--color-project-title);
+  transition:
+    color var(--duration) var(--ease-out),
+    translate var(--duration) var(--ease-out);
+}
+
+.project-card:hover .project-card__title,
+.project-card:focus-visible .project-card__title {
+  color: var(--color-primary-text);
+  translate: var(--space-2) 0;
+}
+
+.project-card__type {
+  color: var(--color-gray-60);
+  text-align: right;
+}

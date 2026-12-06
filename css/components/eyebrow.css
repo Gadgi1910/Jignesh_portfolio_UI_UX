@@ -1,0 +1,16 @@
+/* ==========================================================================
+   Eyebrow + section heading
+   .eyebrow   small orange uppercase label above a heading (use with .t-eyebrow)
+   .section-heading  eyebrow + heading pair with the standard gap
+   ========================================================================== */
+
+.eyebrow {
+  color: var(--color-primary-text);
+}
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--stack-sm);
+}

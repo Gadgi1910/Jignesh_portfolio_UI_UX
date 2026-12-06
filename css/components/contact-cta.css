@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Contact invitation — "Let's create something meaningful together."
+   Figma: "Contact invitation". Eyebrow + heading spacing: .section-heading
+   ========================================================================== */
+
+.contact-cta__inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-7);
+}
+
+.contact-cta__text {
+  max-width: 830px;
+}
+
+.contact-cta__title {
+  color: var(--color-gray-80);
+}
+
+@media (max-width: 768px) {
+  .contact-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-6);
+  }
+}
+
+/* Dark band variant (home page): black background, white heading */
+.contact-cta--dark {
+  background-color: var(--color-gray-90);
+}
+
+.contact-cta--dark .contact-cta__title {
+  color: var(--color-white);
+}
+
+/* Brighter orange keeps the small label readable on black */
+.contact-cta--dark .eyebrow {
+  color: var(--color-primary);
+}
+
+/* Optional supporting line under the heading */
+.contact-cta__lead {
+  max-width: var(--measure);
+  color: var(--color-gray-70);
+}
+
+.contact-cta--dark .contact-cta__lead {
+  color: var(--color-gray-20);
+}

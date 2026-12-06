@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Jignesh Gadgi</title>
+    <meta
+      name="description"
+      content="About Jignesh Gadgi, a UI/UX designer combining research, creativity and functionality."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jignesh Gadgi" />
+    <meta property="og:title" content="About — Jignesh Gadgi" />
+    <meta property="og:description" content="About Jignesh Gadgi, a UI/UX designer combining research, creativity and functionality." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&display=swap"
+    />
+    <script>
+      /* Before first paint: JS flag, and the 0–100% loader on the first page of a visit */
+      (function (root) {
+        var seen = false;
+        root.classList.add("js");
+        try {
+          seen = sessionStorage.getItem("jg-loaded") === "1";
+        } catch (error) {}
+        if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          root.classList.add("has-loader");
+        }
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/pages/about.css" />
+    <script src="../js/vendor/gsap.min.js" defer></script>
+    <script src="../js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="../js/animations/motion.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/animations/page-transition.js" defer></script>
+    <script src="../js/animations/loader.js" defer></script>
+    <script src="../js/animations/cursor.js" defer></script>
+    <script src="../js/animations/scroll-animations.js" defer></script>
+    <script src="../js/animations/interactions.js" defer></script>
+  </head>
+
+  <body class="page-about">
+    <a class="skip-link t-button" href="#main">SKIP TO CONTENT</a>
+    <div class="loader" aria-hidden="true">
+      <div class="container loader__inner">
+        <div class="loader__meta t-caption">
+          <span>Jignesh Gadgi</span>
+          <span>AI-Assisted Designer</span>
+        </div>
+        <div class="loader__footer">
+          <p class="loader__count"><span data-loader-count>0</span><span class="loader__percent">%</span></p>
+          <div class="loader__status t-caption">
+            <span data-loader-status>Loading</span>
+            <span>Portfolio 2026</span>
+          </div>
+          <div class="loader__bar"><span data-loader-bar></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- ================= Header ================= -->
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+          <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+        </a>
+
+        <div class="site-header__utilities">
+          <p class="datetime t-caption">
+            <span data-date>Oct 14, 2026</span>
+            <span class="datetime__divider" aria-hidden="true">|</span>
+            <span data-time>10:42 AM</span>
+          </p>
+
+          <button
+            class="menu-toggle t-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu" aria-haspopup="dialog"
+            data-menu-toggle
+          >
+            <span class="menu-toggle__label">MENU</span>
+            <span class="menu-toggle__icon">
+              <img src="../assets/icons/menu-duo-md.svg" width="24" height="24" alt="" />
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- ================= Menu overlay ================= -->
+    <div class="menu-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+      <div class="site-header">
+        <div class="container site-header__inner">
+          <a class="site-header__logo" href="../index.html" aria-label="Jignesh — home">
+            <img src="../assets/icons/jignesh-branding.svg" width="98" height="25" alt="Jignesh" />
+          </a>
+
+          <div class="site-header__utilities">
+            <p class="datetime t-caption">
+              <span data-date>Oct 14, 2026</span>
+              <span class="datetime__divider" aria-hidden="true">|</span>
+              <span data-time>10:42 AM</span>
+            </p>
+
+            <button class="menu-toggle t-nav" type="button" data-menu-close>
+              <span class="menu-toggle__label">Close</span>
+              <span class="menu-close__icon">
+                <img src="../assets/icons/close-x.svg" width="24" height="24" alt="" />
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container menu-overlay__body">
+        <div class="menu-overlay__context">
+          <div class="menu-overlay__identity">
+            <p class="menu-overlay__name t-h4">Jignesh Gadgi</p>
+            <p class="menu-overlay__muted t-caption">AI-Assisted Designer</p>
+          </div>
+        </div>
+
+        <nav class="menu-overlay__main" aria-label="Main">
+          <ul class="menu-links">
+            <li>
+              <a class="menu-link" href="../index.html">
+                <span class="menu-link__index t-caption">01</span>
+                <span class="menu-link__label t-nav-xl">Home</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="projects.html">
+                <span class="menu-link__index t-caption">02</span>
+                <span class="menu-link__label t-nav-xl">Projects</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="contact.html">
+                <span class="menu-link__index t-caption">03</span>
+                <span class="menu-link__label t-nav-xl">Contact Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+            <li>
+              <a class="menu-link" href="about.html" aria-current="page">
+                <span class="menu-link__index t-caption">04</span>
+                <span class="menu-link__label t-nav-xl">About Me</span>
+                <img class="menu-link__arrow" src="../assets/icons/arrow-up-right.svg" width="36" height="36" alt="" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-overlay__footer">
+        <div class="container menu-overlay__footer-inner">
+          <p class="menu-overlay__muted t-caption">© 2026 Jignesh Gadgi</p>
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- ================= Introduction ================= -->
+      <section class="about-intro" aria-labelledby="about-intro-title">
+        <div class="container about-intro__inner">
+          <div class="page-context">
+            <p class="eyebrow t-eyebrow">ABOUT US / THE DESIGNER</p>
+            <p class="status-badge t-label">
+              <img src="../assets/icons/status-dot.svg" width="8" height="8" alt="" />
+              AVAILABLE
+            </p>
+          </div>
+
+          <h1 class="about-intro__title t-h1" id="about-intro-title">
+            A little about me.<br />
+            A lot about design.
+          </h1>
+
+          <div class="about-bio">
+            <div class="about-bio__portrait">
+              <img src="../assets/images/profile-avatar.jpg" width="1000" height="1503" alt="Jignesh Gadgi standing outdoors in a navy blazer" />
+            </div>
+
+            <div class="about-bio__content">
+              <h2 class="t-h3">Hi, I’m Jignesh Gadgi.</h2>
+              <div class="about-bio__copy">
+                <p class="t-body-lg">I’m an AI-Assisted UI/UX Designer based in Ahmedabad, India.</p>
+                <p class="t-body-lg">
+                  With 3.5+ years of professional experience, I work across the complete design
+                  process, from understanding user requirements and creating user journeys to designing
+                  interfaces, building interactive prototypes, and exploring design-to-code workflows.
+                </p>
+                <p class="t-body-lg">
+                  I use tools like Figma, Claude AI, Visual Studio Code, and Figma MCP integration to
+                  make my design process more efficient and bring ideas closer to working products.
+                </p>
+                <p class="t-body-lg">
+                  I believe technology should support good design, not replace the thinking behind it.
+                  My focus is always on creating clear, practical, and user-friendly experiences.
+                </p>
+              </div>
+
+              <dl class="about-bio__stats">
+                <div class="about-bio__stat">
+                  <dt class="about-bio__stat-label t-label">Projects Completed</dt>
+                  <dd class="t-stat">25+</dd>
+                </div>
+                <div class="about-bio__stat">
+                  <dt class="about-bio__stat-label t-label">Years of Experience</dt>
+                  <dd class="t-stat">3.5+</dd>
+                </div>
+              </dl>
+
+              <a class="btn t-button" href="#">
+                DOWNLOAD RESUME
+                <span class="btn__icon" aria-hidden="true">
+                  <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                  <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Design approach ================= -->
+      <section class="approach" aria-labelledby="approach-title">
+        <div class="container approach__inner">
+          <div class="section-heading">
+            <p class="eyebrow t-eyebrow">HOW I THINK</p>
+            <h2 class="t-h2" id="approach-title">Understand. Design. Build.</h2>
+          </div>
+
+          <ol class="approach__principles">
+            <li class="approach__principle">
+              <span class="eyebrow t-eyebrow">01</span>
+              <h3 class="t-h4">Understand the problem</h3>
+              <p class="t-body-lg">
+                I start by understanding user needs, business requirements, and the problems a product
+                needs to solve.
+              </p>
+            </li>
+            <li class="approach__principle">
+              <span class="eyebrow t-eyebrow">02</span>
+              <h3 class="t-h4">Design with purpose</h3>
+              <p class="t-body-lg">
+                I create user flows, wireframes, and thoughtful interfaces that make complex
+                experiences simple and easy to use.
+              </p>
+            </li>
+            <li class="approach__principle">
+              <span class="eyebrow t-eyebrow">03</span>
+              <h3 class="t-h4">Build and refine</h3>
+              <p class="t-body-lg">
+                I use interactive prototyping and AI-assisted development workflows to explore ideas,
+                test interactions, and bring designs closer to functional products.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= Capabilities ================= -->
+      <section class="capabilities section" aria-labelledby="capabilities-title">
+        <div class="container capabilities__inner">
+          <div class="capabilities__intro">
+            <div class="section-heading">
+              <p class="eyebrow t-eyebrow">WHAT I BRING</p>
+              <h2 class="t-h2" id="capabilities-title">
+                From idea<br />
+                to interface.
+              </h2>
+            </div>
+            <p class="t-body-lg">
+              I combine user-centered design, creative problem-solving, and AI-assisted workflows to
+              create digital products that look good and work well.
+            </p>
+          </div>
+
+          <ul class="capabilities__list">
+            <li class="capability">
+              <h3 class="t-h4">User experience design</h3>
+              <p class="t-body-lg">
+                Understanding user needs, organising information and shaping intuitive journeys.
+              </p>
+            </li>
+            <li class="capability">
+              <h3 class="t-h4">User interface design</h3>
+              <p class="t-body-lg">
+                Responsive web and mobile interfaces, visual hierarchy, typography, design systems, and
+                reusable components.
+              </p>
+            </li>
+            <li class="capability">
+              <h3 class="t-h4">AI-Assisted Design &amp; Prototyping</h3>
+              <p class="t-body-lg">
+                Using Claude AI and other design tools to explore ideas, improve workflows, generate
+                design concepts, and accelerate interactive prototyping.
+              </p>
+            </li>
+            <li class="capability">
+              <h3 class="t-h4">Design-to-code workflow</h3>
+              <p class="t-body-lg">
+                Working with Figma MCP, Claude AI, and Visual Studio Code to translate Figma designs
+                into functional front-end interfaces and refine the implementation.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= Contact invitation ================= -->
+      <section class="contact-cta contact-cta--dark section" id="contact" aria-labelledby="contact-title" data-cursor-theme="dark">
+        <div class="container contact-cta__inner">
+          <div class="contact-cta__text section-heading">
+            <p class="eyebrow t-eyebrow">HAVE AN IDEA IN MIND?</p>
+            <h2 class="contact-cta__title t-h2" id="contact-title">
+              Let’s design it.<br />
+              Let’s build it.
+            </h2>
+            <p class="contact-cta__lead t-body-lg">
+              Have a product idea or a design challenge? Let’s bring it to life through thoughtful
+              design and the right tools.
+            </p>
+          </div>
+
+          <a class="btn t-button" href="contact.html">
+            GET IN TOUCH
+            <span class="btn__icon" aria-hidden="true">
+              <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <p class="site-footer__name t-brand">Jignesh Gadgi</p>
+            <p class="t-body-lg">
+              Let's build something amazing together. I'm always open to new projects and
+              collaborations.
+            </p>
+            <a class="btn t-button" href="contact.html">
+              GET IN TOUCH
+              <span class="btn__icon" aria-hidden="true">
+                <img class="btn__arrow" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+                <img class="btn__arrow btn__arrow--next" src="../assets/icons/arrow-right-sm.svg" width="24" height="24" alt="" />
+              </span>
+            </a>
+          </div>
+
+          <nav class="site-footer__nav t-nav" aria-label="Footer">
+            <a href="../index.html">Home</a>
+            <a href="about.html" aria-current="page">About Us</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="site-footer__bottom">
+          <ul class="social-links">
+            <li>
+              <a class="social-link t-label" href="https://www.instagram.com/jigneshgadgi_19/" target="_blank" rel="noopener">
+                INSTAGRAM
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="https://www.linkedin.com/in/jignesh-ui-ux/" target="_blank" rel="noopener">
+                LINKEDIN
+              </a>
+            </li>
+            <li>
+              <a class="social-link t-label" href="#">
+                BEHANCE
+              </a>
+            </li>
+          </ul>
+
+          <p class="site-footer__copyright t-caption">© 2026 Jignesh Gadgi. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

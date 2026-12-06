@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Page transition curtain
+   Covers the page from first paint (html.js), then js/animations/
+   page-transition.js lifts it. If scripts fail, the fallback animation
+   still reveals the page.
+   ========================================================================== */
+
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  background-color: var(--color-primary);
+  pointer-events: none;
+}
+
+html.js .page-transition {
+  display: block;
+  animation: page-transition-fallback 0.6s var(--ease-out) 2.5s forwards;
+}
+
+html.js .page-transition.is-ready {
+  animation: none;
+}
+
+@keyframes page-transition-fallback {
+  to {
+    transform: translateY(-100%);
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js .page-transition {
+    display: none;
+  }
+}
