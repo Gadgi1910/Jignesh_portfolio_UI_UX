@@ -35,10 +35,6 @@
   max-width: var(--measure);
 }
 
-.portfolio-intro__note {
-  color: var(--color-gray-60);
-}
-
 @media (max-width: 768px) {
   .portfolio-intro__context {
     flex-direction: column;
